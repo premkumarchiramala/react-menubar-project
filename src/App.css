@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.menu-btn {
+  font-size: 25px;
+  margin: 20px;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100%;
+  background: #222;
+  color: white;
+  transition: 0.4s;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.close-btn,
+.theme-btn {
+  font-size: 22px;
+  border: none;
+  background: none;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+.menu-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.menu-item:hover {
+  background: #444;
+}
+
+.active-menu {
+  background: #555;
+}
+
+.submenu {
+  padding-left: 30px;
+}
+
+.submenu li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.content {
+  padding: 50px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 240px;
+  }
+}
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  z-index: 1100;
+}
